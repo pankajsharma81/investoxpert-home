@@ -2,14 +2,14 @@
 
 Responsive homepage built from the provided Figma design.
 
-**Live demo:** ADD_YOUR_VERCEL_URL
+**Live demo:** https://investoxpert-home.vercel.app
 
 ## Tech stack
 Next.js (App Router), React, TypeScript, Tailwind CSS
 
 ## Setup
 ```bash
-git clone https://github.com/YOUR_USERNAME/investoxpert-home.git
+git clone https://github.com/pankajsharma81/investoxpert-home.git
 cd investoxpert-home
 npm install
 npm run dev
