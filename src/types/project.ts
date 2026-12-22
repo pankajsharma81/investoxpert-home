@@ -12,4 +12,8 @@ export type Project = {
   tag: string;
   categories: ProjectCategory[];
   image: string;
+  logo: string;
+  config: string;
+  possession: string;
+  score: string;
 };

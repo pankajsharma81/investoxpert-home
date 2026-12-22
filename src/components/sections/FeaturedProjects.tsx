@@ -8,13 +8,23 @@ export default async function FeaturedProjects() {
   const projects = await getProjects();
 
   return (
-    <section className="py-16">
+    <section className="py-12 lg:py-24">
       <Container>
-        <p className="text-sm font-medium text-accent">Featured Projects</p>
-        <h2 className="text-2xl font-semibold md:text-3xl">
-          Featured Project in Gurgaon
-        </h2>
-        <ProjectGrid projects={projects} />
+        <ProjectGrid
+          projects={projects}
+          heading={
+            <div className="shrink-0">
+              <p className="font-medium text-accent">Feature Projects</p>
+              <h2 className="text-xl font-medium sm:text-2xl">
+                Featured Project in Gurgaon{" "}
+                <span aria-hidden="true" className="text-accent">▾</span>
+              </h2>
+              <p className="text-xs text-slate-400">
+                Curated opportunities matching your search.
+              </p>
+            </div>
+          }
+        />
       </Container>
     </section>
   );
