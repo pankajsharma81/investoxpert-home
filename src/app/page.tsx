@@ -12,6 +12,10 @@ import Offices from "@/components/sections/Offices";
 import Testimonials from "@/components/sections/Testimonials";
 import Events from "@/components/sections/Events";
 import Journey from "@/components/sections/Journey";
+import Footer from "@/components/layout/Footer";
+import DreamHome from "@/components/sections/DreamHome";
+import Faq from "@/components/sections/Faq";
+import Values from "@/components/sections/Values";
 
 export default function Home() {
   return (
@@ -34,6 +38,9 @@ export default function Home() {
         <Testimonials />
         <Events />
         <Journey />
+        <Values />
+        <DreamHome />
+        <Faq />
       </main>
     </>
   );
