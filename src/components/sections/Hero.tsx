@@ -1,4 +1,5 @@
 import Container from "@/components/ui/Container";
+import SearchPanel from "./SearchPanel";
 
 export default function Hero() {
   return (
@@ -27,6 +28,7 @@ export default function Hero() {
             confidence all across India.
           </p>
         </div>
+        <SearchPanel />
       </Container>
     </section>
   );
