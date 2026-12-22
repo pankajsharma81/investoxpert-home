@@ -10,6 +10,8 @@ import ConsultationBanner from "@/components/sections/ConsultationBanner";
 import WhyUs from "@/components/sections/WhyUs";
 import Offices from "@/components/sections/Offices";
 import Testimonials from "@/components/sections/Testimonials";
+import Events from "@/components/sections/Events";
+import Journey from "@/components/sections/Journey";
 
 export default function Home() {
   return (
@@ -26,10 +28,12 @@ export default function Home() {
         <CityMarkets />
         <Insights />
         <Awards />
-<ConsultationBanner />
-<WhyUs />
-<Offices />
-<Testimonials />
+        <ConsultationBanner />
+        <WhyUs />
+        <Offices />
+        <Testimonials />
+        <Events />
+        <Journey />
       </main>
     </>
   );
