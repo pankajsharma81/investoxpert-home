@@ -5,6 +5,11 @@ import FeaturedProjects from "@/components/sections/FeaturedProjects";
 import Hero from "@/components/sections/Hero";
 import CityMarkets from "@/components/sections/CityMarkets";
 import Insights from "@/components/sections/Insights";
+import Awards from "@/components/sections/Awards";
+import ConsultationBanner from "@/components/sections/ConsultationBanner";
+import WhyUs from "@/components/sections/WhyUs";
+import Offices from "@/components/sections/Offices";
+import Testimonials from "@/components/sections/Testimonials";
 
 export default function Home() {
   return (
@@ -20,6 +25,11 @@ export default function Home() {
         </Suspense>
         <CityMarkets />
         <Insights />
+        <Awards />
+<ConsultationBanner />
+<WhyUs />
+<Offices />
+<Testimonials />
       </main>
     </>
   );
