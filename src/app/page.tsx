@@ -1,13 +1,13 @@
-import Container from "@/components/ui/Container";
+import Header from "@/components/layout/Header";
+import Hero from "@/components/sections/Hero";
 
 export default function Home() {
   return (
-    <main>
-      <Container className="py-20">
-        <h1 className="text-4xl font-bold">
-          <span className="text-accent">#1</span> Real Estate Partner
-        </h1>
-      </Container>
-    </main>
+    <>
+      <Header />
+      <main>
+        <Hero />
+      </main>
+    </>
   );
 }
