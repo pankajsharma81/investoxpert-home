@@ -1,11 +1,14 @@
 import Image from "next/image";
 
+const contactAnswer =
+  "Please call 9880083870 or email info@investoxpert.com and our team will help you.";
+
 const faqs = [
   { question: "How does InvestoXpert help me choose the right property?", answer: "Our experts shortlist options based on your budget and goals." },
-  { question: "Do you charge any fees for consultation?", answer: "Add the answer from your design or the company." },
-  { question: "Can I get expert guidance for NRI investments?", answer: "Add the answer from your design or the company." },
+  { question: "Do you charge any fees for consultation?", answer: contactAnswer },
+  { question: "Can I get expert guidance for NRI investments?", answer: contactAnswer },
   { question: "How do I schedule a site visit or consultation?", answer: "Use the Contact Us button to send your request." },
-  { question: "What documents are required to book a property?", answer: "Add the answer from your design or the company." },
+  { question: "What documents are required to book a property?", answer: contactAnswer },
 ];
 
 const button =
@@ -30,7 +33,7 @@ export default function Faq() {
             your goals.
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
-            <a href="#" className={`${button} bg-accent`}>
+            <a href="mailto:info@investoxpert.com?subject=Free%20consultation" className={`${button} bg-accent`}>
               <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4 shrink-0" fill="currentColor">
                 <path d="M7 2h2v3h6V2h2v3h3v5H4V5h3zM4 11h16v11H4z" />
               </svg>

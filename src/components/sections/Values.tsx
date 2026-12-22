@@ -12,7 +12,7 @@ export default function Values() {
   return (
     <section className="py-12">
       <Container>
-        <div className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,618px)]">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,618px)]">
           <div className="md:pt-3 lg:pl-3">
             <h2 className="text-3xl font-medium lg:text-[44px]">What We Stand For</h2>
             <span aria-hidden="true" className="mt-4 block h-[3px] w-[50px] bg-slate-500" />
@@ -21,7 +21,7 @@ export default function Values() {
             </p>
           </div>
           <div className="relative aspect-[618/472] w-full">
-            <Image src="/images/team.jpg" alt="The InvestoXpert team" fill sizes="(min-width: 768px) 618px, 100vw" className="object-cover" />
+            <Image src="/images/team.jpg" alt="The InvestoXpert team" fill sizes="(min-width: 1024px) 618px, 100vw" className="object-cover" />
           </div>
         </div>
 

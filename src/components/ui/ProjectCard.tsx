@@ -31,7 +31,7 @@ export default function ProjectCard({ project }: { project: Project }) {
         <p className="mt-1">{project.config}</p>
 
         <div className="mt-1 flex flex-wrap items-center justify-between gap-1">
-          <span>Procession: {project.possession}</span>
+          <span>Possession: {project.possession}</span>
           <span
             className={`rounded-full border px-2 text-[7px] font-medium leading-[14px] text-green-700 ${
               filledScore ? "border-transparent bg-[#f3f5dc]" : "border-green-600"
